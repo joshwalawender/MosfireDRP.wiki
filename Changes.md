@@ -42,5 +42,5 @@ __Important Note__: The [Ureka package has been deprecated](http://ssb.stsci.edu
 * Disabled cosmic ray rejection for the case of less than 5 exposures
 * There is no need to specify one of the observations in Rectify: Rectify will use the first of the files listed in the Offset files.
 
-| Previous: [Contents](../manual.html) | Next: [Preface](02preface.html) |
+| Previous: [Contents](../Home) | Next: [Preface](Preface) |
 |----------|----------|
