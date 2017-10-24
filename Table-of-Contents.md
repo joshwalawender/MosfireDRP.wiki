@@ -1,5 +1,3 @@
-# Table of Contents
-
 1. [Changes in Version 2016](pages/01changes.html)
 2. [Preface](pages/02preface.html)
 3. [Installing the Data Reduction Pipeline](pages/03installing.html)
